@@ -8,8 +8,8 @@ A public-testnet application for source-by-source evidence, Rho Observer network
 
 [![CI](https://github.com/aixaria0/Rholox/actions/workflows/ci.yml/badge.svg)](https://github.com/aixaria0/Rholox/actions/workflows/ci.yml)
 
-[Live workspace](https://rholox.com/) ·
-[Rho Observer console](https://rholox.com/#rho-observer) ·
+[Static workspace preview](https://sunaria.si/Rholox/) ·
+Rho Observer console in the workspace ·
 [Observer source](https://github.com/rhovision-org/rho-observer) ·
 [Review evidence](docs/UI-ASSURANCE.md)
 
@@ -17,9 +17,11 @@ A public-testnet application for source-by-source evidence, Rho Observer network
 
 > **Evidence-first by design.** An HTTP 200, matching finalized snapshots, proven ancestry and independent consensus finality are separate assertions. The interface preserves that distinction even when only some nodes respond.
 
-[Live workspace](https://rholox.com/) · [Observer service](https://github.com/rhovision-org/rho-observer) · [Browser verification](docs/UI-ASSURANCE.md) · [Review matrix](docs/REVIEW.md)
+[Static workspace preview](https://sunaria.si/Rholox/) · [Observer service](https://github.com/rhovision-org/rho-observer) · [Browser verification](docs/UI-ASSURANCE.md) · [Review matrix](docs/REVIEW.md)
 
 **Public testnet only.** Test REV and test assets have no monetary value; the network may reset. This release does not establish mainnet readiness, production custody or an independently audited financial protocol.
+
+The existing static preview at `sunaria.si/Rholox/` responds over HTTPS. The intended custom domain `rholox.com` currently fails HTTPS certificate validation; use the verified HTTPS preview in the meantime. Preview availability is not a test of testnet features or a proof of deployment parity.
 
 ## Release record
 
@@ -71,7 +73,7 @@ transactions and exchange components keep their existing behavior.
 
 ## Rho Observer experience
 
-The dedicated [Rho Observer console](https://rholox.com/#rho-observer) is an explanatory, read-only monitoring surface built on the same validated cached report as Network Console. It adds a node-topology visualization, real per-source finalized heights and transport errors, coverage and age readouts, a method/boundaries switch, evidence verdict details and one-click export of the raw cached report.
+The dedicated Rho Observer console in the workspace is an explanatory, read-only monitoring surface built on the same validated cached report as Network Console. It adds a node-topology visualization, real per-source finalized heights and transport errors, coverage and age readouts, a method/boundaries switch, evidence verdict details and one-click export of the raw cached report.
 
 The display does not manufacture an uptime score, bond quorum, cryptographic certificate or historical chart from missing data.
 
